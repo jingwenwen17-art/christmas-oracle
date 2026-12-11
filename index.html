@@ -1,0 +1,13 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>圣诞夜的神谕 · Christmas Oracle</title>
+<link rel="stylesheet" href="assets/styles.css"><div id=room></div><canvas id=snow></canvas><nav><button id=viewMode onclick="toggleAtmosphere()">赏雪</button><button onclick="home()">小屋</button><button onclick="book()">图鉴</button><button onclick="historyList()">来信</button><button onclick="sound=!sound;this.textContent=sound?'音效开':'音效关';bell()">音效开</button></nav><main id=m></main><dialog id=pop></dialog>
+
+
+<div id=gestureControls><button id=cam onclick="toggleCam()" aria-pressed="false" title="使用摄像头识别手势，画面仅在本机处理">✦ 开启手势</button><button id=sensitivity onclick="cycleSensitivity()" title="点击切换手势灵敏度">灵敏度 · 高</button></div>
+<video muted playsinline hidden aria-hidden="true" tabindex="-1" id=preview></video><div id=tip role=status aria-live=polite></div><div id=cursor hidden>✧</div>
+
+
+<script src="assets/game.js"></script>
+<script src="assets/effects.js"></script>
+<script src="assets/gesture-engine.js"></script>
+<script src="assets/gesture.js"></script>
+</html>
